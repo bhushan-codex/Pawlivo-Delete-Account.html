@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Request deletion of your Pawlivo account and associated personal data.">
+<title>Delete Pawlivo Account | Bhushan CodeX Studio</title>
+<style>
+:root{--green:#176b50;--dark:#124c3b;--mint:#eaf6f0;--ink:#20332d;--muted:#61736b;--line:#dce8e1;--red:#a33b35}
+*{box-sizing:border-box}
+body{margin:0;background:#f5f9f6;color:var(--ink);font:16px/1.65 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+header{padding:42px 18px 30px;text-align:center;background:linear-gradient(135deg,#e8f7ef,#f7fcf9);border-bottom:1px solid var(--line)}
+.brand{font-weight:800;color:var(--green);letter-spacing:.12em;text-transform:uppercase;font-size:13px}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.15;color:var(--dark);margin:12px 0}
+.sub{color:var(--muted);margin:0}
+main{width:min(760px,calc(100% - 30px));margin:28px auto 48px;background:white;border:1px solid var(--line);border-radius:18px;padding:clamp(20px,4vw,38px);box-shadow:0 12px 36px #174b350f}
+h2{font-size:20px;color:var(--dark);margin:28px 0 8px}
+.notice{background:var(--mint);border-left:4px solid var(--green);padding:13px 16px;border-radius:8px;margin:18px 0}
+.warning{background:#fff6f4;border-left:4px solid var(--red);padding:13px 16px;border-radius:8px;margin:18px 0}
+label{display:block;font-weight:650;margin:15px 0 6px}
+input,textarea{width:100%;padding:13px 14px;border:1px solid #cbd9d1;border-radius:9px;font:inherit;color:var(--ink);background:#fff}
+input:focus,textarea:focus{outline:3px solid #bfe4d1;border-color:var(--green)}
+button{display:inline-block;margin-top:16px;background:var(--green);color:#fff;border:0;border-radius:10px;padding:13px 20px;font:700 16px inherit;cursor:pointer}
+button:hover{background:var(--dark)}
+small,.muted{color:var(--muted)}
+ul{padding-left:22px}
+a{color:var(--green);overflow-wrap:anywhere}
+.card{background:#f8fbf9;border:1px solid var(--line);border-radius:12px;padding:16px;margin-top:12px}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:0 16px 30px}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">Pawlivo · Bhushan CodeX Studio</div>
+  <h1>Delete Your Pawlivo Account</h1>
+  <p class="sub">Request deletion of your account and associated data</p>
+</header>
+<main>
+  <p>
+    You can request deletion of your Pawlivo account and personal information associated with
+    <strong>Pawlivo – Pet Care &amp; Health Records</strong>. This page explains how to submit a request.
+  </p>
+
+  <div class="notice">
+    <strong>Account:</strong> Pawlivo<br>
+    <strong>Developer:</strong> Bhushan CodeX Studio<br>
+    <strong>Package name:</strong> com.bhushan.pawlivo
+  </div>
+
+  <h2>Submit an account deletion request</h2>
+  <p>
+    Enter the email address registered with Pawlivo. Select the button to prepare an email request
+    to our support team. Your email application will open so you can review and send it.
+  </p>
+
+  <form id="deleteForm">
+    <label for="email">Registered Pawlivo email address</label>
+    <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+    <label for="details">Additional details (optional)</label>
+    <textarea id="details" name="details" rows="3" placeholder="Add any information that may help us identify your request. Do not include your password."></textarea>
+    <button type="submit">Prepare account deletion email</button>
+  </form>
+  <p><small>This static page does not transmit or store your information. It opens your email application with a pre-filled message. The request is submitted only when you send that email.</small></p>
+
+  <div class="warning">
+    <strong>Never enter or email your password.</strong> We will never ask you to send your Pawlivo password. We may request reasonable information to verify account ownership.
+  </div>
+
+  <h2>What data can be deleted?</h2>
+  <p>After verifying your request, we will delete or de-identify personal data associated with your account that is under our control, subject to applicable legal retention requirements and protected backup cycles. This may include:</p>
+  <ul>
+    <li>Account profile information, such as your name, email address and account identifier.</li>
+    <li>Pet profiles, pet photos and pet details stored in your Pawlivo account.</li>
+    <li>Health records, vaccination records, medication schedules and veterinary visit records.</li>
+    <li>Feeding, grooming, weight and care records.</li>
+    <li>Reminders, appointments, notes and associated documents stored in Pawlivo cloud services.</li>
+    <li>Other account-associated data that is not required to be retained by law.</li>
+  </ul>
+
+  <h2>What may be retained?</h2>
+  <ul>
+    <li>Limited records that must be retained to meet legal, accounting, security or fraud-prevention obligations.</li>
+    <li>Information in protected backups until those backups are rotated or deleted under the applicable backup cycle.</li>
+    <li>Copies you previously downloaded, exported, shared with another app or sent to another person. Those copies may need to be deleted separately by you or the recipient.</li>
+  </ul>
+
+  <h2>What happens to my subscription?</h2>
+  <p>
+    Deleting your Pawlivo account does <strong>not</strong> automatically cancel a Google Play subscription.
+    Please cancel any active Pawlivo subscription separately in Google Play:
+    <a href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener noreferrer">Manage Google Play subscriptions</a>.
+  </p>
+
+  <h2>Need help?</h2>
+  <div class="card">
+    <strong>Bhushan CodeX Studio</strong><br>
+    App: Pawlivo – Pet Care &amp; Health Records<br>
+    Email: <a href="mailto:bhushancodexstudio@gmail.com">bhushancodexstudio@gmail.com</a><br>
+    Email subject: <strong>Pawlivo Account and Data Deletion</strong>
+  </div>
+  <p>
+    If the email button does not work, send your request directly to
+    <a href="mailto:bhushancodexstudio@gmail.com?subject=Pawlivo%20Account%20and%20Data%20Deletion">bhushancodexstudio@gmail.com</a>
+    using the subject shown above. Please send the request from your registered email address where possible.
+  </p>
+
+  <h2>Request processing</h2>
+  <p>
+    We will review the request, verify account ownership where reasonably necessary, and process
+    deletion in accordance with applicable law. We may contact you if additional information is
+    needed. Account deletion is not complete merely by opening this page or preparing an email;
+    the request must be sent and processed.
+  </p>
+</main>
+<footer>© 2026 Bhushan CodeX Studio · Pawlivo – Pet Care &amp; Health Records</footer>
+<script>
+document.getElementById('deleteForm').addEventListener('submit', function(event) {
+  event.preventDefault();
+  const email = document.getElementById('email').value.trim();
+  const details = document.getElementById('details').value.trim();
+  if (!email) return;
+  const subject = 'Pawlivo Account and Data Deletion';
+  const body = [
+    'I request deletion of my Pawlivo account and associated personal data.',
+    '',
+    'Registered Pawlivo email: ' + email,
+    details ? 'Additional details: ' + details : '',
+    '',
+    'I understand that account ownership may need to be verified.',
+    'I have not included my password.'
+  ].filter(Boolean).join('\n');
+  window.location.href = 'mailto:bhushancodexstudio@gmail.com?subject=' +
+    encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+});
+</script>
+</body>
+  </html>
+  
